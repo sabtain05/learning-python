@@ -6,7 +6,7 @@ if 5 > 2:
 
 
 x=98
-y=596
+y="Hola, I'll be successful one day inshallah"
 
 print(x)
 print(y)

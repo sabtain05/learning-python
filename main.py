@@ -1,6 +1,6 @@
 print("Hola I'm learning Python")
 print("python is fun bro")
-print("I'm learning python just to know about Web scraping.")
+print("I'm learning python just to go deep in Web scraping.")
 
 
 if 5 > 2:

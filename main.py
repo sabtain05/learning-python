@@ -8,7 +8,7 @@ if 5 > 2:
 
 #This is  a comment bitch!
 x=98
-y="Hola, I'll be successful one day inshallah"
+y="programmers don't have life"
 z="i've enough money to live a life full of freedom"
 print(x)
 print(y)

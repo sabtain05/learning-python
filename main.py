@@ -1,4 +1,6 @@
 print("Hola I'm learning Python")
+print("python is fun bro")
+
 
 
 if 5 > 2:

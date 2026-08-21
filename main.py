@@ -9,7 +9,7 @@ if 5 > 2:
 #This is  a comment bitch!
 x=98
 y="programmers don't have life"
-z="struggling to live in a competitive environment"
+z="i've enough money to live a life full of freedom"
 print(x)
 print(y)
 print(z)

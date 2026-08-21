@@ -70,5 +70,8 @@ print(v + p)
 x="python is awesome"
 
 def myfunc():
+        x= "python"
         print(x)
 myfunc()
+
+print(x)

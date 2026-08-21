@@ -6,7 +6,7 @@ print("I'm learning python just to go deep in Web scraping.")
 if 5 > 2:
         print("Five is greater than two")
 
-#This is  a comment bitch!
+#This is  a comment!
 x=98
 y="programmers don't have life"
 z="i've enough money to live a life full of freedom"

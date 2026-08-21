@@ -4,7 +4,7 @@ print('Hola I am learning Python.', end=" "); print('python is awesome'); print(
 if 5 > 2:
         print("Five is greater than two")
 
-#This is  a comment. I'm just writing it for practicing!
+#This is  a comment. I'm just writing it for practice!
 x=5
 y="programmers don't have life"
 z="struggling to live in a competitive environment."

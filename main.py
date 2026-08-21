@@ -26,3 +26,10 @@ z= float(158)
 print(x)
 print(y)
 print(z)
+
+
+x= 552
+y="Ali"
+
+print(type(x))
+print(type(y))

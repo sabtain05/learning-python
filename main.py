@@ -115,3 +115,7 @@ print(type(x))
 x= None
 print(x)
 print(type(x))
+
+x= -631298774525685
+print(x)
+print(type(x))

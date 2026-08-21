@@ -11,3 +11,8 @@ z="struggling to live in a competitive environment."
 print(x)
 print(y)
 print(z)
+
+print(125 + 19856)
+print(1239)
+print(12458*9632)
+print(46562/123)

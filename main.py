@@ -107,3 +107,7 @@ print(type(x))
 x= bytearray(200)
 print(x)
 print(type(x))
+
+x= memoryview(bytes(10))
+print(x)
+print(type(x))

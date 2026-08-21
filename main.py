@@ -89,6 +89,9 @@ print(x)
 print(type(x))
 
 x= range(1000000)
-
 print(x)
 print(list(x))
+
+x= frozenset({'apple', 'banana', 'cherry'})
+print(x)
+print(type(x))

@@ -75,7 +75,7 @@ myfunc()
 
 print(x)
 
-x=1k
+x=1j
 
 print(x)
 print(type(x))

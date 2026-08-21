@@ -66,3 +66,9 @@ v=565
 p=4582
 
 print(v + p)
+
+x="python is awesome"
+
+def myfunc():
+        print(x)
+myfunc()

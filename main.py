@@ -53,7 +53,7 @@ print(MYVAR)
 print(myvar2)
 
 
-x,y,z = "apple", "banana", "Orange"
+x=y=z = "Orange"
 
 print(x, end=" ")
 print(y, end=" ")

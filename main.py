@@ -96,6 +96,6 @@ x= frozenset({'apple', 'banana', 'cherry'})
 print(x)
 print(type(x))
 
-x= "True"
+x= True
 print(x)
 print(type(x))

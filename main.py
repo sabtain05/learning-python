@@ -88,7 +88,7 @@ x= {"age": "47", "name" : "cherry"}
 print(x)
 print(type(x))
 
-x= range(1000000)
+x= range(1000)
 print(x)
 print(list(x))
 

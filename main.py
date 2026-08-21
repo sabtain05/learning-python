@@ -1,4 +1,4 @@
-print('Hola I am learning Python'); print("python is awesome"); print("I'm learning python just to go deep in Web scraping.")
+print('Hola I am learning Python'); print('python is awesome'); print("I'm learning python just to go deep in Web scraping.")
 
 
 if 5 > 2:

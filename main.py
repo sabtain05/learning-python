@@ -74,3 +74,8 @@ def myfunc():
 myfunc()
 
 print(x)
+
+x=1k
+
+print(x)
+print(type(x))

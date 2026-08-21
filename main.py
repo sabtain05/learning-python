@@ -30,6 +30,8 @@ print(z)
 
 x= 552
 y="Ali"
+z= 120.5
 
 print(type(x))
 print(type(y))
+print(type(z))

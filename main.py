@@ -1,3 +1,6 @@
+import random
+print(random.randrange(1,100))
+
 print('Hola I am learning Python.', end=" "); print('python is awesome'); print("I'm learning python just to go deep in Web scraping.")
 
 

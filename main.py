@@ -19,7 +19,7 @@ print(12458*9632)
 print(46562/123)
 
 
-x= str(23365mnhjkdjk)
+x= str(215253223)
 y= int(125396234556)
 z= float(158)
 

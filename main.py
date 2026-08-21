@@ -27,7 +27,7 @@ print(x)
 print(y)
 print(z)
 
-
+S= 4545
 x= 552
 y="Ali"
 z= 120.5
@@ -35,3 +35,4 @@ z= 120.5
 print(type(x))
 print(type(y))
 print(type(z))
+print(S)

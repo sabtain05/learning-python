@@ -95,3 +95,7 @@ print(list(x))
 x= frozenset({'apple', 'banana', 'cherry'})
 print(x)
 print(type(x))
+
+x= "True"
+print(x)
+print(type(x))

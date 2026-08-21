@@ -17,3 +17,12 @@ print(125 + 19856)
 print(1239)
 print(12458*9632)
 print(46562/123)
+
+
+x= str(23365mnhjkdjk)
+y= int(125396234556)
+z= float(158)
+
+print(x)
+print(y)
+print(z)

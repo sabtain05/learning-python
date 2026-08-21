@@ -119,3 +119,7 @@ print(type(x))
 x= -631298774525685
 print(x)
 print(type(x))
+
+x=13e9
+print(x)
+print(type(x))

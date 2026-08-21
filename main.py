@@ -103,3 +103,7 @@ print(type(x))
 x= b"Hola"
 print(x)
 print(type(x))
+
+x= bytearray(200)
+print(x)
+print(type(x))

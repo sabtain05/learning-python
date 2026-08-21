@@ -99,3 +99,7 @@ print(type(x))
 x= True
 print(x)
 print(type(x))
+
+x= b"Hola"
+print(x)
+print(type(x))

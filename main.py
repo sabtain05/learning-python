@@ -61,3 +61,8 @@ print(z)
 
 name = input("Enter your name: ")
 print(name)
+
+v=565
+p=4582
+
+print(v + p)

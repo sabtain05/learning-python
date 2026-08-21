@@ -87,3 +87,8 @@ print(type(x))
 x= {"age": "47", "name" : "cherry"}
 print(x)
 print(type(x))
+
+x= range(100)
+
+print(x)
+print(list(x))

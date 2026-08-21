@@ -59,4 +59,5 @@ print(x, end=" ")
 print(y, end=" ")
 print(z)
 
-input("Enter your name: ")
+name = input("Enter your name: ")
+print(name)

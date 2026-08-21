@@ -58,3 +58,5 @@ x=y=z = "Orange"
 print(x, end=" ")
 print(y, end=" ")
 print(z)
+
+input("Enter your name: ")

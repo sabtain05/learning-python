@@ -56,5 +56,5 @@ print(myvar2)
 x,y,z = "apple", "banana", "Orange"
 
 print(x, end=" ")
-print(y, end" ")
+print(y, end=" ")
 print(z)

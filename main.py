@@ -245,5 +245,5 @@ print(x)
 
 num=685
 
-x="Weekend" if num > 700 else "Week" if num>500 else "Holidays"
+x="Weekend" if num == 700 else "Week" if num == 685 else "Holidays"
 print(x)

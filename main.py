@@ -147,3 +147,6 @@ print(a[3])
 
 for x in "banana":
         print(x)
+
+a="Pakistan"
+print(len(a))

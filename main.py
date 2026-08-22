@@ -162,4 +162,4 @@ p="Pakistan"
 print(p[1:])
 
 p="Pakistan"
-print(p.upper())
+print(p.lower())

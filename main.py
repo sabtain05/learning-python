@@ -146,4 +146,4 @@ print(a[2])
 print(a[3])
 
 for x in "banana":
-print(x)
+        print(x)

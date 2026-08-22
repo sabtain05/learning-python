@@ -132,3 +132,9 @@ print(x)
 
 x='2.9'
 print(type(x))
+
+
+a= """this is a multiline string,
+you can use it to write a multiline essay or paragraph.
+however you r very intelligent if you caught my mistake in the paragraph."""
+print(a)

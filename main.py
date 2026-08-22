@@ -163,3 +163,6 @@ print(p[1:])
 
 p="Pakistan"
 print(p.lower())
+
+a=" Peter Parker"
+print(a.strip())

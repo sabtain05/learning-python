@@ -249,4 +249,4 @@ x="Weekend" if num == 700 else "Week" if num == 685 else "Holidays"
 print(x)
 
 x=9
-print(x>6 or x<10)
+print(not(x>6 or x<10))

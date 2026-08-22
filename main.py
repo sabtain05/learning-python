@@ -213,3 +213,10 @@ print(bool(myobj))
 def myfunction():
         return True
 print(myfunction())
+
+def myfunction():
+        return True
+if myfunction():
+        print("Yes!")
+else:
+        print("No!")

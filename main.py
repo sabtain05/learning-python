@@ -176,3 +176,7 @@ print(a.split())
 age= 65
 txt=f"I am john and i am {age} years old"
 print(txt)
+
+price= 65
+txt=f"I am john and i am {price:.2f} years old"
+print(txt)

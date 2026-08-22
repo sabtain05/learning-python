@@ -172,3 +172,7 @@ print(a.replace("P", "S"))
 
 a="Peter Parker"
 print(a.split())
+
+age= 65
+txt=f"I am john and i am {age} years old"
+print(txt)

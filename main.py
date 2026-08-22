@@ -159,4 +159,4 @@ if "free" in txt:
         print("Yes, free is present")
 
 p="Pakistan"
-print(p[1:6])
+print(p[:6])

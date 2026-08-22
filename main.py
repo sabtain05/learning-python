@@ -222,3 +222,7 @@ if myfunction():
         print("Yes!")
 else:
         print("No!")
+
+
+x=200
+print(isinstance(x, int))

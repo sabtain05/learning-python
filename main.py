@@ -169,3 +169,6 @@ print(a.strip())
 
 a=" Peter Parker"
 print(a.replace("P", "S"))
+
+a="Peter Parker"
+print(a.split())

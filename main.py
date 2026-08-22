@@ -242,3 +242,8 @@ num=685
 
 x="Weekend" if num > 700 else "Weekdays"
 print(x)
+
+num=685
+
+x="Weekend" if num > 700 else "Week" if num>500 else "Holidays"
+print(x)

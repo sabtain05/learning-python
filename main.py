@@ -160,3 +160,6 @@ if "free" in txt:
 
 p="Pakistan"
 print(p[1:])
+
+p="Pakistan"
+print(p.upper())

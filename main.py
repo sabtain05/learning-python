@@ -145,5 +145,5 @@ print(a[1])
 print(a[2])
 print(a[3])
 
-for x= 'banana'
+for x in 'banana'
 print(x)

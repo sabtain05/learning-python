@@ -138,3 +138,9 @@ a= """this is a multiline string,
 you can use it to write a multiline essay or paragraph.
 however you r very intelligent if you caught my mistake in the paragraph."""
 print(a)
+
+a= 'hola'
+print(x[0])
+print(x[1])
+print(x[2])
+print(x[3])

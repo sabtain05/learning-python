@@ -186,3 +186,6 @@ print(txt)
 
 txt=" we are so called \"Anonymous\" in the world"
 print(txt)
+
+print(10 > 9)
+print(2>6)

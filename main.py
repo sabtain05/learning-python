@@ -197,3 +197,6 @@ if a > b :
         print("a wins")
 else:
         print("b wins")        
+
+
+print(bool(122.64552))

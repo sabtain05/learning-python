@@ -150,3 +150,6 @@ for x in "banana":
 
 a="Pakistan"
 print(len(a))
+
+txt= "All things are free!"
+print("free" in txt)

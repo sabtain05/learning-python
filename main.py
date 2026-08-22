@@ -189,3 +189,11 @@ print(txt)
 
 print(10 > 9)
 print(2>6)
+
+a= 56232
+b= 455656
+
+if a > b :
+        print("a wins")
+else:
+        print("b wins")        

@@ -183,3 +183,6 @@ print(txt)
 
 txt=f"it is for {5645 * 363} usd"
 print(txt)
+
+txt=" we are so called \"Anonymous\" in the world"
+print(txt)

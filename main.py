@@ -237,3 +237,8 @@ sum3= sum2+ 4574564
 print(sum1)
 print(sum2)
 print(sum3)
+
+num=685
+
+x="Weekend" if num > 700 else "Weekdays"
+print(x)

@@ -153,3 +153,7 @@ print(len(a))
 
 txt= "All things are free!"
 print("free" in txt)
+
+txt="All things are free for now!"
+if "free" in txt: 
+        print("Yes, free is present")

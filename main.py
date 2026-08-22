@@ -180,3 +180,6 @@ print(txt)
 price= 65
 txt=f"I am john and i am {price:.2f} years old"
 print(txt)
+
+txt=f"it is for {5645 * 363} usd"
+print(txt)

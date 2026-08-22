@@ -166,3 +166,6 @@ print(p.lower())
 
 a=" Peter Parker"
 print(a.strip())
+
+a=" Peter Parker"
+print(a.replace("P", "S"))

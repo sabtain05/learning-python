@@ -129,3 +129,6 @@ print(type(x))
 
 x=3+5j
 print(x)
+
+x='2.9'
+print(type(x))

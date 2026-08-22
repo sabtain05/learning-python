@@ -226,3 +226,14 @@ else:
 
 x=200
 print(isinstance(x, int))
+
+
+print(1235+57456)
+
+sum1= 1545 + 54656
+sum2= sum1 + 2545674
+sum3= sum2+ 4574564
+
+print(sum1)
+print(sum2)
+print(sum3)

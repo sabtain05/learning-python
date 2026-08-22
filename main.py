@@ -200,3 +200,5 @@ else:
 
 
 print(bool(122.64552))
+print(bool({}))
+print(bool(""))

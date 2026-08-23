@@ -259,3 +259,5 @@ print(x is y)
 
 x= ['apple', 'banana', 'cherry']
 print('banana' in x)
+
+print((9+9)-(9+9))

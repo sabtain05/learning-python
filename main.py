@@ -256,3 +256,6 @@ y=[1,2,3]
 
 print(x == y)
 print(x is y)
+
+x= ['apple', 'banana', 'cherry']
+print('banana' in x)

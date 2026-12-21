@@ -250,9 +250,3 @@ print(x)
 
 x=9
 print(not(x>6 or x<10))
-
-x=[1,2,3]
-y=[1,2,3]
-
-print(x == y)
-print(x is y)

@@ -1,7 +1,7 @@
 import random
 print(random.randrange(1,10052))
 
-print('Hola I am learning Python.', end=" "); print('python is awesome'); print("I'm learning python just to go deep in Web scraping.")
+print('Hi I am learning Python.', end=" "); print('python is awesome'); print("I'm learning python just to go deep in Web scraping.")
 
 
 if 5 > 2:
